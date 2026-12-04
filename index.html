@@ -167,6 +167,7 @@ const SIM = {
       cards: [
         { label: "True effect", value: round(p.b, 2), note: "what we want to estimate" },
         { label: "Estimate without Z (formula)", value: round(naiveFormula, 2), note: "b + g x rho" },
+        { label: "Bias (without Z − truth)", value: round(naiveFormula - p.b, 2), note: "g x rho" },
         { label: "Estimate without Z (sample)", value: round(s.naive, 2), note: "n = " + p.n + ", fixed seed" },
         { label: "Estimate with Z in the model", value: round(s.adjusted, 2), note: "same sample" }
       ],
