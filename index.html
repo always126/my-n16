@@ -172,7 +172,7 @@ const SIM = {
         { label: "Estimate with Z in the model", value: round(s.adjusted, 2), note: "same sample" }
       ],
       chart: {
-        type: "line", title: "Estimated effect of X on Y when Z is left out", xLabel: "Confounder's correlation with X", yLabel: "Estimated effect",
+        type: "line", title: "Estimated effect of X on Y — naive (omitting Z) vs true", xLabel: "Confounder's correlation with X", yLabel: "Estimated effect",
         x: rhos,
         series: [
           { name: "Formula: b + g x rho", values: formulaLine },
